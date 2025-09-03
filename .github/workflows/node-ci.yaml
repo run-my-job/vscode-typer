@@ -1,17 +1,9 @@
 name: VSCode build
 
-on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
-  workflow_dispatch:
-  schedule:
-    - cron: "0 0 * * *" # Every day at midnight
-
+on: push
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
